@@ -1,15 +1,30 @@
 # Testing
 
-## Strategy
-<TODO: unit/integration/e2e scope and rationale.>
+No automated test suite. Infrastructure is validated through manual verification of service availability, network connectivity, and backup integrity.
 
-## How to run
+## Verification
+
 ```bash
-<test command>
+# Container status
+pct list
+
+# Service health checks
+curl -s http://192.168.1.103/health    # Registo Horas backend
+ping 192.168.1.100                      # Proxmox host
+
+# Tailscale connectivity
+tailscale status
+
+# ZFS pool health
+zpool status
+
+# Backup verification
+ls -la /var/lib/vz/dump/
 ```
 
-## Coverage
-<TODO: coverage target or current coverage.>
-
 ## Notes
-- <Edge case or known gap>
+
+- Each container validated after provisioning by checking service endpoints
+- Firewall rules tested by attempting connections from outside allowed ranges
+- Backup restore tested by creating a snapshot and rolling back a test container
+- DNS resolution verified through Pi-hole query logs

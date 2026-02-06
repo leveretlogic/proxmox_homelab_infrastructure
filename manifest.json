@@ -1,0 +1,30 @@
+{
+  "title": "Proxmox Homelab Infrastructure",
+  "slug": "proxmox-homelab-infrastructure",
+  "tier": "A",
+  "status": "Active",
+  "summary": "Production self-hosted Proxmox VE platform with 6 services, Cloudflare Tunnel, Tailscale VPN, ZFS storage, and automated backups.",
+  "tags": ["Proxmox", "Cloudflare Tunnel", "Tailscale", "ZFS", "Home Automation"],
+  "demo": "/docs/assets/demo.gif",
+  "screenshots": [
+    "/docs/assets/screenshot-01.png",
+    "/docs/assets/screenshot-02.png",
+    "/docs/assets/screenshot-03.png"
+  ],
+  "links": {
+    "live": null,
+    "github": "https://github.com/coelhof12/proxmox_homelab_infrastructure",
+    "portfolio": "https://www.pixelcompile.com/pt/portfolio/proxmox-homelab-infrastructure"
+  },
+  "techStack": {
+    "frontend": ["Proxmox Web UI", "Pi-hole Dashboard", "Jellyfin"],
+    "backend": ["Proxmox VE 8.4", "LXC", "QEMU/KVM"],
+    "data": ["ZFS", "PostgreSQL"],
+    "infra": ["Cloudflare Tunnel", "Tailscale", "UFW", "Pi-hole", "nginx"]
+  },
+  "highlights": [
+    "Security risk score reduced from 7.5 to 3.0/10 through systematic hardening audit",
+    "Zero-trust public access via Cloudflare Tunnel — no port forwarding or exposed IP",
+    "One-click backup automation via macOS/iOS Shortcuts over Tailscale VPN"
+  ]
+}
