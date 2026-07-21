@@ -70,7 +70,6 @@ zpool status               # Check ZFS pool health
 | Description | Screenshot |
 |-------------|------------|
 | Proxmox node overview | ![Screenshot](/docs/assets/screenshot-01.png) |
-| Network topology diagram | ![Screenshot](/docs/assets/screenshot-02.png) |
 | Pi-hole dashboard | ![Screenshot](/docs/assets/screenshot-03.png) |
 
 ## License
