@@ -8,12 +8,11 @@
   "demo": "/docs/assets/demo.gif",
   "screenshots": [
     "/docs/assets/screenshot-01.png",
-    "/docs/assets/screenshot-02.png",
     "/docs/assets/screenshot-03.png"
   ],
   "links": {
     "live": null,
-    "github": "https://github.com/coelhof12/proxmox_homelab_infrastructure",
+    "github": "https://github.com/leveretlogic/proxmox_homelab_infrastructure",
     "portfolio": "https://www.pixelcompile.com/pt/portfolio/proxmox-homelab-infrastructure"
   },
   "techStack": {
